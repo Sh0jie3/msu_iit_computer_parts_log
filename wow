@@ -1,0 +1,55 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	new file:   add_item.php
+#	new file:   api/item_types.php
+#	new file:   assets/css/styles.css
+#	new file:   assets/img/delete_icon.png
+#	new file:   assets/img/edit_icon.jpg
+#	new file:   assets/img/edit_icon.png
+#	new file:   assets/img/logo.png
+#	new file:   assets/js/scripts.js
+#	new file:   delete_item.php
+#	new file:   edit_item.php
+#	new file:   edit_profile.php
+#	new file:   index.php
+#	new file:   login.php
+#	new file:   logout.php
+#	new file:   register.php
+#	new file:   search_filter.php
+#	new file:   view_users.php
+#
+# Changes not staged for commit:
+#	deleted:    ../add_item.php
+#	deleted:    ../database.php
+#	deleted:    ../delete_icon.png
+#	deleted:    ../delete_item.php
+#	deleted:    ../edit_icon.jpg
+#	deleted:    ../edit_icon.png
+#	deleted:    ../edit_item.php
+#	deleted:    ../edit_profile.php
+#	modified:   ../index.php
+#	deleted:    ../item.php
+#	deleted:    ../item_types.php
+#	deleted:    ../js/scripts.js
+#	deleted:    ../login.php
+#	deleted:    ../logo.png
+#	deleted:    ../logout.php
+#	deleted:    ../msu_iit_computer_parts_log.json
+#	deleted:    ../msu_iit_computer_parts_log.sql
+#	deleted:    ../register.php
+#	deleted:    ../search_filter.php
+#	deleted:    ../styles.css
+#	deleted:    ../user.php
+#	deleted:    ../view_users.php
+#
+# Untracked files:
+#	../backend/
+#	../database/
+#	../frontend/
+#

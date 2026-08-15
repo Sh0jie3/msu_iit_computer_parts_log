@@ -1,0 +1,31 @@
+[
+{"type":"header","version":"5.2.1","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"msu_iit_computer_parts_log"},
+{"type":"table","name":"items","database":"msu_iit_computer_parts_log","data":
+[
+{"item_id":"19","name":"Dell","type":"Laptops","quantity":"3","description":"Blue","borrowed_by":"16","date_borrowed":"2025-12-06 16:18:44","borrow_date":null,"borrowed_date":null},
+{"item_id":"20","name":"Apple","type":"Chargers","quantity":"3","description":"Big","borrowed_by":"16","date_borrowed":"2025-12-06 16:18:53","borrow_date":null,"borrowed_date":null},
+{"item_id":"21","name":"Bose","type":"Headphones","quantity":"1","description":"Black","borrowed_by":"16","date_borrowed":"2025-12-06 16:19:04","borrow_date":null,"borrowed_date":null},
+{"item_id":"22","name":"Viper","type":"Mice","quantity":"2","description":"Green","borrowed_by":"16","date_borrowed":"2025-12-06 16:19:21","borrow_date":null,"borrowed_date":null},
+{"item_id":"23","name":"Dell","type":"Monitors","quantity":"1","description":"24\"","borrowed_by":"17","date_borrowed":"2025-12-06 16:19:57","borrow_date":null,"borrowed_date":null},
+{"item_id":"24","name":"samsung","type":"Projectors","quantity":"3","description":"Old","borrowed_by":"17","date_borrowed":"2025-12-06 16:20:26","borrow_date":null,"borrowed_date":null},
+{"item_id":"25","name":"Bose","type":"Speakers","quantity":"2","description":"Bass","borrowed_by":"17","date_borrowed":"2025-12-06 16:20:55","borrow_date":null,"borrowed_date":null},
+{"item_id":"26","name":"Mac","type":"Laptops","quantity":"2","description":"Black","borrowed_by":"18","date_borrowed":"2025-12-06 16:22:00","borrow_date":null,"borrowed_date":null},
+{"item_id":"27","name":"Apple Charger","type":"Adapters","quantity":"3","description":"White","borrowed_by":"18","date_borrowed":"2025-12-06 16:22:23","borrow_date":null,"borrowed_date":null},
+{"item_id":"28","name":"Dota","type":"Mouse Pads","quantity":"5","description":"Black","borrowed_by":"18","date_borrowed":"2025-12-06 16:22:35","borrow_date":null,"borrowed_date":null}
+]
+}
+,{"type":"table","name":"record","database":"msu_iit_computer_parts_log","data":
+[
+
+]
+}
+,{"type":"table","name":"users","database":"msu_iit_computer_parts_log","data":
+[
+{"user_id":"16","username":"user1","email":"user1@yahoo.com","password":"$2y$10$8VHXNEKUgLnGd28u4q3B0OeC6vP06ETHHC96qGmU5zHqKo0cm73xm","role":"user"},
+{"user_id":"17","username":"user2","email":"user2@yahoo.com","password":"$2y$10$56pd5wvv\/CqXEpU3Th\/P0e3Feix4xM7Ps1LFFB5NsUphG3L8GMNVy","role":"user"},
+{"user_id":"18","username":"user3","email":"user3@yahoo.com","password":"$2y$10$eFSy8Rmkw24IFnZg7KV\/cu9T2nZQ2.auQWPSBl\/\/y9mYJG9EteyEm","role":"user"},
+{"user_id":"19","username":"admin","email":"admin@yahoo.com","password":"$2y$10$.5HSbViawQKA8F60SSDoouWZXUHTQoo52yzKxHhBrdEum4yBrCvLS","role":"admin"}
+]
+}
+]
